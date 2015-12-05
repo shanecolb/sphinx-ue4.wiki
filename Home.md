@@ -5,5 +5,5 @@ This is essentially a port of the functionality of Pocketsphinx.
 # Usage:
 Create 
 
-![](https%3A//drive.google.com/c37d55f4-276f-4f3d-a817-e13b64400f63)
+![](http//drive.google.com/c37d55f4-276f-4f3d-a817-e13b64400f63)
 
