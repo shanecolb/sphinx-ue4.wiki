@@ -24,3 +24,15 @@ From a key event of 'S', call Shutdown on the speech recognition actor.
 3. Finally, the word spoken event will simply print the phrase to the screen.
 
 ![](http://i.imgur.com/tJSEbRs.png)
+
+# Plans ahead
+* Adding additional languages: 
+Currently there exists a number of sphinx trained language models for languages other than English. If the language is supported by Unreal Engine 4, and there exists a trained model, then I will add it.
+* Improving the accuracy:  
+At the moment, my testing has seem been anecdotal testing of me, speaking into a microphone.
+I wish to work on improving the accuracy. Either by tweaking of the parameters passed into Sphinx, or by the tweaking of the keyword tolerance values for the keyword Tolerance enumeration.
+
+# Known Issues
+At the moment, there is a minor issue, where a phrase is spoken eg "start game", and the phrase is not detected.
+The phrase is then spoken again, and then both phrases are detected.
+Eg. "start game" "start game"
