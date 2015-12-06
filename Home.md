@@ -10,5 +10,5 @@ _It is currently configured to listen for the phrases ("open browser", "close br
 - If the blueprint is unavailable, perform the following steps, in the blueprint of your choosing.
 
 1. When the begin game event is fired, create a Speech Recognition actor, and save a reference to this actor.
-![](https://drive.google.com/file/d/0BxR5qe2wdwSLS0Myc0xFdG5EakU/view?usp=sharing)
+![](http://i.imgur.com/EMFAAr2.png)
 
