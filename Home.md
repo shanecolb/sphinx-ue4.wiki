@@ -26,9 +26,9 @@ From a key event of 'S', call Shutdown on the speech recognition actor.
 ![](http://i.imgur.com/tJSEbRs.png)
 
 # Plans ahead
-* Adding additional languages: 
+* **Adding additional languages:**  
 Currently there exists a number of sphinx trained language models for languages other than English. If the language is supported by Unreal Engine 4, and there exists a trained model, then I will add it.
-* Improving the accuracy:  
+* **Improving the accuracy:**  
 At the moment, my testing has seem been anecdotal testing of me, speaking into a microphone.
 I wish to work on improving the accuracy. Either by tweaking of the parameters passed into Sphinx, or by the tweaking of the keyword tolerance values for the keyword Tolerance enumeration.
 
