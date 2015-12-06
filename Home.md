@@ -3,12 +3,13 @@ A speech recognition plugin for Unreal Engine 4.
 This is essentially a port of the functionality of Pocketsphinx.
 
 # How to use:
-= Copy Plugins and Content folder into the project of your choosing.
-- Open the project, and enable the Speech Recognition plugin.
-- I have included within the Content folder, a configured demo asset. This blueprint showcases the speech recognition plugin.
+*  Copy Plugins and Content folder into the project of your choosing.
+* Open the project, and enable the Speech Recognition plugin.
+* I have included within the Content folder, a configured demo asset. This blueprint showcases the speech recognition plugin.
 _It is currently configured to listen for the phrases ("open browser", "close browser", "hello world"). If one of the spoken phrases is detected, then the phrase is logged to the screen._
-- If the blueprint is unavailable, I have included steps/screenshots that can be followed:
+* If the blueprint is unavailable, I have included steps/screenshots that can be followed:
 
+## Blueprint Changes
 1. When the Begin Game event is fired, create a Speech Recognition actor, and save a reference to this actor.
 After this, bind a method to OnWordSpoken. (This method will be triggered each time a recognised phrase is spoken)
 Lastly, ensure Shutdown is called during End Play.
