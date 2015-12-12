@@ -22,11 +22,9 @@ Lastly, ensure Shutdown is called during End Play.
 2. From a key event of 'I', call Init on the speech recognition actor. 
 Init is passed an array of Recognition keywords. (this is explained later)
 From a key event of 'S', call Shutdown on the speech recognition actor.
-
 ![](http://i.imgur.com/RXcmP0T.png)
 
 3. Finally, the word spoken event will simply print the phrase to the screen.
-
 ![](http://i.imgur.com/tJSEbRs.png)
 
 ## Plans ahead
