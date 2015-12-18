@@ -5,7 +5,7 @@ This is essentially a port of the functionality of Pocketsphinx.
 # How to use:
 * Copy Plugins and Content folders into the project of your choosing.
 * Download and extract the following archive into the path "Content/model" within your project.
-[Language Models](https://drive.google.com/file/d/0BxR5qe2wdwSLWEFwWVQybmU2SGs/view?usp=sharing)
+[Language Models](https://drive.google.com/file/d/0BxR5qe2wdwSLMUVZQmpaUDRHeTg/view?usp=sharing)
 
 ![](http://i.imgur.com/sdKiB4s.png?1)
 * Open the project, and enable the Speech Recognition plugin.
